@@ -1,0 +1,1 @@
+How does the data structure look like in the sliced and converted files?
